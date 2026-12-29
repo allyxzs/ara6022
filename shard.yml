@@ -1,0 +1,10 @@
+name: ara6022
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Public Services Organizer — Record of protocols and appointments (ARA 6022, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6022:
+    main: src/main.cr
