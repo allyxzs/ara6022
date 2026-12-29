@@ -1,0 +1,33 @@
+{
+ "n": 6022,
+ "name": "Public Services Organizer",
+ "function": "Record of protocols and appointments",
+ "palette": "#80ffdb",
+ "layout": "field",
+ "port": 60220,
+ "defaults": [
+  64.0,
+  16.0,
+  2.0,
+  10.0
+ ],
+ "result": [
+  48.0,
+  4.8,
+  36.0,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (public service errands)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M16 40 L60 20 L104 40 M26 52 v34 M46 52 v34 M74 52 v34 M94 52 v34 M16 96 h88\" fill=\"none\" stroke=\"#80ffdb\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+}
